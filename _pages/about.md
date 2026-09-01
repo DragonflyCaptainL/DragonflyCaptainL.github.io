@@ -129,7 +129,7 @@ If you have any questions about my research, or if you are interested in potenti
 # 🤝 Professional Service
 - Guest editor for Electronics.
 - Reviewer for leading journals including IEEE JSAC, IEEE TMC, ACM TIOT, ACM TKDD, IEEE IoT-J, and Computer Networks.
-- Reviewer for international conferences including IEEE GLOBECOM 2024, IEEE ICPADS 2025, MSN 2024, CSAE 2023.
+- Reviewer for international conferences including ACM UbiComp Workshop 2026, IEEE GLOBECOM 2024, IEEE ICPADS 2025, MSN 2024, CSAE 2023.
 
 
   
