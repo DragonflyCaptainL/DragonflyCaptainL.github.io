@@ -89,6 +89,7 @@ If you have any questions about my research, or if you are interested in potenti
 27. <span class="pub-tag"><font color="Red">[IEEE/ACM IWQoS'21]</font></span> **Jianwei Liu**, Xiang Zou, Jinsong Han, Feng Lin, Kui Ren. "BioDraw: Reliable Multi-Factor User Authentication with One Single Finger Swipe". [[<font color="blue"><u>PDF</u></font>]](pdf/BioDraw_iwqos20.pdf) (CCF B)
 
 ## Journal
+1. <span class="pub-tag"><font color="Red">[IEEE TDSC'26]</font></span> Jiyang Chen, **Jianwei Liu**, Jinsong Han. "Vocabulary-Unconstrained and Speaker-Robust Speech Eavesdropping via mmWave Sensing". [[<font color="blue"><u>PDF</u></font>]](pdf/TDSC_ArgusEar_R2_black.pdf)
 1. <span class="pub-tag"><font color="Red">[IEEE IOT-J'26]</font></span> Hefei Wang, **Jianwei Liu<sup>#</sup>**, Yinghui He<sup>#</sup>, Guanding Yu, Jinsong Han. "High-Fidelity and Location-Robust Respiratory Waveform Monitoring with Single-Antenna WiFi". [[<font color="blue"><u>PDF</u></font>]](https://arxiv.org/pdf/2604.20397) [[<font color="blue"><u>Demo</u></font>]](pdf/RespirFi_demo.mp4) 
 1. <span class="pub-tag"><font color="Red">[电子学报'26]</font></span> **刘建伟**, 陈佳彤, 姚信威, 韩劲松, “基于行为多样性数据增强的RFID手势识别技术”. [[<font color="blue"><u>PDF</u></font>]](https://www.ejournal.org.cn/previewFile?id=106574720&type=pdf&lang=zh) (CCF A)
 1. <span class="pub-tag"><font color="Red">[IEEE TMC'25]</font></span> Ziqi Ye, Qiqi Xiao, **Jianwei Liu<sup>#</sup>**, Yinghui He<sup>#</sup>, Guanding Yu, Jinsong Han. "Practical WiFi Indoor Localization: Unleashing the Potential of GNNs for Accuracy and Robustness". [[<font color="blue"><u>PDF</u></font>]](https://www.researchgate.net/publication/398396057_Practical_WiFi_Indoor_Localization_Unleashing_the_Potential_of_GNNs_for_Accuracy_and_Robustness) (CCF A)
@@ -128,8 +129,8 @@ If you have any questions about my research, or if you are interested in potenti
   
 # 🤝 Professional Service
 - Guest editor for Electronics.
-- Reviewer for leading journals including IEEE JSAC, IEEE TMC, ACM TIOT, ACM TKDD, IEEE IoT-J, and Computer Networks.
-- Reviewer for international conferences including ACM CHI 2027, ACM UbiComp Workshop 2026, ACM MM 2025, IEEE GLOBECOM 2024, IEEE ICPADS 2025, MSN 2024, CSAE 2023.
+- Reviewer for leading journals including IEEE JSAC, IEEE TMC, ACM TIOT, ACM TKDD, IEEE IoT-J, EAAI, and Computer Networks.
+- Reviewer for international conferences including ACM CHI 2027, ACM UbiComp Demo 2026, ACM MM 2025, IEEE GLOBECOM 2024, IEEE ICPADS 2025, MSN 2024, CSAE 2023.
 
 
   
