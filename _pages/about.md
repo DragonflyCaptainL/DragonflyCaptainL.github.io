@@ -52,6 +52,7 @@ If you have any questions about my research, or if you are interested in potenti
 
 # ⭐ News
 
+- 2026.11: ArgusEar was accepted by IEEE TDSC.
 - 2026.08: SynthFi was accepted by ACM UIST 2026. We released the [<font color="blue"><u>code</u></font>](https://github.com/Percilot/SynthFi).
 - 2026.04: RespirFi was accepted by IEEE IoT-J. We released the [<font color="blue"><u>demo video</u></font>](pdf/RespirFi_demo.mp4).
 - 2026.03: A paper on RFID data augmentation was accepted by Chinese Journal of Electronics (电子学报).
