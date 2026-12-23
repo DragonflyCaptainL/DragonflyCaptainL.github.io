@@ -48,7 +48,7 @@ If you have any questions about my research, or if you are interested in potenti
 # 💼 Experience
 
 - 2026.7 – Present, Assistant Researcher, Academy of Advanced Interdisciplinary Science and Technology, Zhejiang University of Technology.
-- 2024.7 – 2026.6, Postdoctoral Researcher, College of Information Science and Electronic Engineering, Zhejiang University, and School of Information and Electrical Engineering, working with [Prof. Guanding Yu](https://scholar.google.com/citations?hl=zh-CN&user=EMADq2wAAAAJ) and [Prof. Jiantao Yuan](http://person.zucc.edu.cn/details?teacherId=8220).
+- 2024.7 – 2026.6, Postdoctoral Researcher, College of Information Science and Electronic Engineering, Zhejiang University, and School of Information and Electrical Engineering, Hangzhou City University, working with [Prof. Guanding Yu](https://scholar.google.com/citations?hl=zh-CN&user=EMADq2wAAAAJ), [Prof. Jiantao Yuan](http://person.zucc.edu.cn/details?teacherId=8220), and Jiantao Yuan.
 
 # ⭐ News
 
