@@ -32,7 +32,7 @@ redirect_from:
 </style>
 
 <p style="font-size: 1.05em; line-height: 1.8;">
-I am Jianwei Liu (刘建伟), an assistant researcher at Zhejiang University of Technology. I received the Ph.D. degree from the School of Cyber Science and Technology and College of Computer Science and Technology at Zhejiang University. I joined Prof. Jinsong Han’s research group in 2018, mainly focusing on Mobile computing & Wireless Sensing & IoT Security & Artificial Intelligence. I have co-authored 40+ papers in leading venues and journals, including USENIX Security, ACM MobiCom, ACM UIST, ACM SenSys, ACM MobiSys, IEEE INFOCOM, ACM UbiComp, IEEE JSAC, IEEE/ACM TON, IEEE TMC, and IEEE TDSC, with <a href='https://scholar.google.com/citations?user=X0RQ4XwAAAAJ&hl'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> over 900 citations.
+I am Jianwei Liu (刘建伟), an assistant researcher at Zhejiang University of Technology. I received the Ph.D. degree from the School of Cyber Science and Technology and College of Computer Science and Technology at Zhejiang University. I joined Prof. Jinsong Han’s research group in 2018, mainly focusing on Mobile computing & Wireless Sensing & IoT Security & Artificial Intelligence. I have co-authored 40+ papers in leading venues and journals, including USENIX Security, ACM MobiCom, ACM UIST, ACM SenSys, ACM MobiSys, IEEE INFOCOM, ACM UbiComp, IEEE JSAC, IEEE/ACM TON, IEEE TMC, and IEEE TDSC, with <a href='https://scholar.google.com/citations?user=X0RQ4XwAAAAJ&hl'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> over 950 citations.
 <br>
 If you have any questions about my research, or if you are interested in potential collaboration, please feel free to contact me via email: <u>jianweiliu@zju.edu.cn</u>.
 </p>
@@ -52,15 +52,18 @@ If you have any questions about my research, or if you are interested in potenti
 
 # ⭐ News
 
+- 2026.12: BPB-YOLO was accepted by IEEE TMC.
+- 2026.12: Heimdall and WiGen were accepted by IEEE INFOCOM 2027.
 - 2026.11: ArgusEar was accepted by IEEE TDSC.
 - 2026.08: SynthFi was accepted by ACM UIST 2026. We released the [<font color="blue"><u>code</u></font>](https://github.com/Percilot/SynthFi).
 - 2026.04: RespirFi was accepted by IEEE IoT-J. We released the [<font color="blue"><u>demo video</u></font>](pdf/RespirFi_demo.mp4).
-- 2026.03: A paper on RFID data augmentation was accepted by Chinese Journal of Electronics (电子学报).
 
 
 # 📝 Publications (\* co-first author &nbsp;&nbsp; # corresponding author)
 
 ## Conference
+1. <span class="pub-tag"><font color="Red">[IEEE INFOCOM'27]</font></span> **Jianwei Liu**, Penghui Liu, Xiaoyu Wang, Xin-Wei Yao, Jinsong Han. “Towards Few-Shot WiFi Gesture Recognition via Physics-Informed High-Fidelity Data Generation”. [[<font color="blue"><u>PDF</u></font>]](pdf/.pdf) [[<font color="blue"><u>Code</u></font>]]() (CCF-A)
+2. <span class="pub-tag"><font color="Red">[IEEE INFOCOM'27]</font></span> Jiyang Chen<sup>*</sup>, **Jianwei Liu<sup>*</sup>**, Rui Xiao, Leqi Zhao, Wei Gao, Jinsong Han. “Heimdall's Guard: Rooting Out Hidden Voice Recorders via Audio EM Signatures”. [[<font color="blue"><u>PDF</u></font>]](pdf/.pdf) [[<font color="blue"><u>Code</u></font>]]() (CCF-A)
 1. <span class="pub-tag"><font color="Red">[ACM UIST'26]</font></span> **Jianwei Liu**, Jiatong Chen, Rui Xiao, Xing Fu, Xin-Wei Yao, Jinsong Han. “Boosting WiFi-based Gesture Recognition via High-fidelity and Behaviorally Diverse Data Synthesis”. [[<font color="blue"><u>PDF</u></font>]](pdf/SynthFi_UIST26_revision.pdf) [[<font color="blue"><u>Code</u></font>]](https://github.com/Percilot/SynthFi) (CCF-A)
 2. <span class="pub-tag"><font color="Red">[IEEE INFOCOM'26]</font></span> Leqi Zhao, Luxin Shi, **Jianwei Liu<sup>#</sup>**, Rui Xiao<sup>#</sup>, Jinsong Han. “EchoFence: Non-Intrusive Forgery Detection in Video Conferencing via Ultrasonic Sensing”. [[<font color="blue"><u>PDF</u></font>]](pdf/EchoFence_INFOCOM26.pdf) (CCF-A)
 3. <span class="pub-tag"><font color="Red">[IEEE GLOBECOM'25]</font></span> Qiqi Xiao, Ziqi Ye, Yinghui He, **Jianwei Liu**, Guanding Yu. “Meta-GLoc: GNN for Adaptive and Robust WiFi Localization with Meta-Learning”. [[<font color="blue"><u>PDF</u></font>]](pdf/MetaGLoc_GLOBECOM25.pdf) (CCF-C)
@@ -90,6 +93,7 @@ If you have any questions about my research, or if you are interested in potenti
 27. <span class="pub-tag"><font color="Red">[IEEE/ACM IWQoS'21]</font></span> **Jianwei Liu**, Xiang Zou, Jinsong Han, Feng Lin, Kui Ren. "BioDraw: Reliable Multi-Factor User Authentication with One Single Finger Swipe". [[<font color="blue"><u>PDF</u></font>]](pdf/BioDraw_iwqos20.pdf) (CCF B)
 
 ## Journal
+1. <span class="pub-tag"><font color="Red">[IEEE TMC'26]</font></span> Md Mehedi Hassan Dorjoy, Xin-Wei Yao, XIng Fu, Qiang Li, **Jianwei Liu**, Xiangjie Kong. "BPB-YOLO: An Efficient Mobile Framework for Real-Time On-Device Road Damage Monitoring". [[<font color="blue"><u>PDF</u></font>]](pdf/BPB_TMC.pdf)
 1. <span class="pub-tag"><font color="Red">[IEEE TDSC'26]</font></span> Jiyang Chen, **Jianwei Liu**, Jinsong Han. "Vocabulary-Unconstrained and Speaker-Robust Speech Eavesdropping via mmWave Sensing". [[<font color="blue"><u>PDF</u></font>]](pdf/TDSC_ArgusEar_R2_black.pdf)
 1. <span class="pub-tag"><font color="Red">[IEEE IOT-J'26]</font></span> Hefei Wang, **Jianwei Liu<sup>#</sup>**, Yinghui He<sup>#</sup>, Guanding Yu, Jinsong Han. "High-Fidelity and Location-Robust Respiratory Waveform Monitoring with Single-Antenna WiFi". [[<font color="blue"><u>PDF</u></font>]](https://arxiv.org/pdf/2604.20397) [[<font color="blue"><u>Demo</u></font>]](pdf/RespirFi_demo.mp4) 
 1. <span class="pub-tag"><font color="Red">[电子学报'26]</font></span> **刘建伟**, 陈佳彤, 姚信威, 韩劲松, “基于行为多样性数据增强的RFID手势识别技术”. [[<font color="blue"><u>PDF</u></font>]](https://www.ejournal.org.cn/previewFile?id=106574720&type=pdf&lang=zh) (CCF A)
